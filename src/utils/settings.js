@@ -34,7 +34,7 @@ const settingsDefinition = {
   qrCodeImageSize: {
     normalize(value) {
       value = parseInt(value)
-      return [500, 1000, 1500, 2000].includes(value) ? value : 500;
+      return [200, 222, 250, 300, 500, 1000, 1500, 2000].includes(value) ? value : 500;
     },
   },
   whiteOnBlackQRCodeInDarkMode: {

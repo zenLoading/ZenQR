@@ -58,6 +58,10 @@ function GeneratorOptions() {
       <select value={settings?.qrCodeImageSize} onChange={(e) => saveSettings({
         qrCodeImageSize: e.target.value,
       })}>
+        <option value="200">200x200</option>
+        <option value="222">222x222</option>
+        <option value="250">250x250</option>
+        <option value="300">300x300</option>
         <option value="500">500x500</option>
         <option value="1000">1000x1000</option>
         <option value="1500">1500x1500</option>
